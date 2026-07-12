@@ -1,12 +1,16 @@
 # Tasks API
 
 to-do лист с REST API на основе Laravel Sanctum cookie-авторизации и фронтенда Nuxt 4.
+Скриншоты по работе приложения находятся в папке `app_screenshots`
 
 
 ## Быстрый старт (Docker)
 
 Уже имеется база, заполненная демо-данными, так что миграции и сиды запускать не надо
 ```bash
+composer install
+cp .env.example .env
+php artisan key:generate
 docker compose up --build
 ```
 После этого открываем  http://localhost:3000
